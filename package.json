@@ -1,7 +1,7 @@
 {
   "name": "flimsydecent",
   "private": true,
-  "version": "0.1.33",
+  "version": "0.1.34",
   "type": "module",
   "description": "A Decaid skin for the Decent DE1: profiles in categories, per-bag dial-in, live shot dials and a Guide me walkthrough you set up yourself",
   "license": "AGPL-3.0-or-later",
@@ -14,6 +14,8 @@
     "test:watch": "vitest",
     "package": "npm run build && node scripts/package.mjs",
     "install:tablet": "node scripts/install-to-tablet.mjs",
+    "art:ghost": "node scripts/ghost-art/build.cjs",
+    "art:xmas": "node scripts/xmas-art/build.cjs",
     "art:generic": "node scripts/generic-art/build.cjs"
   },
   "devDependencies": {
