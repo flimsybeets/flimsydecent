@@ -14,7 +14,6 @@
     "test:watch": "vitest",
     "package": "npm run build && node scripts/package.mjs",
     "install:tablet": "node scripts/install-to-tablet.mjs",
-    "art:xmas": "node scripts/xmas-art/build.cjs",
     "art:generic": "node scripts/generic-art/build.cjs"
   },
   "devDependencies": {
